@@ -2,7 +2,7 @@
 
 ## JS if it were only Arrays.
 
-Comma, is an experimental string decoder in which code is written using
+Comma is an experimental string decoder in which code is written using
 exclusively arrays and empty elements.
 
 ### Full source code of Comma
@@ -35,7 +35,7 @@ $$,_$_=!$)=>(_a_[$__][$_$   ](_   )[$_](_=>{_$_+=_$$[$$$]//
 [$$_](_)?__$(_,__*(!$$+/*    */   !$$)):__}),_$_);eval(_$$[
 ```
 
-### A Simple Program using Comma:
+### A Simple Program using Comma
 
 ```javascript
 void+
